@@ -36,6 +36,8 @@ telemetry packets FirstDeploymentPackets {
     HiNamespace.cmdSeq.CS_Errors
     ComCcsds.commsBufferManager.NoBuffs
     ComCcsds.commsBufferManager.EmptyBuffs
+    ComCcsds.apidSequenceValidator.MismatchCount
+    ComCcsds.apidSequenceValidator.ReportingEnabled
 
     HiNamespace.rateGroup_1Hz.RgCycleSlips
     HiNamespace.rateGroup_0_5Hz.RgCycleSlips
